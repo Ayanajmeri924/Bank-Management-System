@@ -31,6 +31,18 @@ The project utilizes a relational database named `bankmanagementsystem` with the
 5. **bank:** Records all transaction history (Deposit/Withdrawal).
 
 ## ⚙️ How to Run
+
+## Structure of file path
+Bank-Management-System/
+├── src/                      # All your .java files
+│   └── bank/management/system/
+│       ├── Conn.java
+│       ├── Login.java
+│       └── ... (other files)
+├── icons/                    # All images (atm.jpg, logo.jpg)
+├── lib/                      # External JAR files (MySQL Connector, JCalendar)
+├── sql/                      # (Optional) Export your database schema .sql file
+└── README.md                 # Project documentation
 1. Clone the repository.
 2. Import the `mysql-connector-java` JAR file into your project.
 3. Update the database credentials in `Conn.java`.
